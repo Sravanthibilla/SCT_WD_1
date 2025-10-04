@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopDark - Responsive Shopping</title>
+  <link rel="stylesheet" href="task1.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo">ShopDark</div>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#" id="cartBtn">🛒 Cart <span id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Slide-in Menu -->
+  <div id="menuDrawer">
+    <button class="close-menu" id="closeMenu">&times;</button>
+    <ul>
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#" id="cartBtnMobile">🛒 Cart <span id="cartCountMobile">0</span></a></li>
+    </ul>
+  </div>
+
+  <!-- Shopping Section -->
+  <section class="shop-container">
+    <div class="product-card">
+      <img src="image1.jpg" alt="Running Sneakers" />
+      <div class="product-info">
+        <h3>Running Sneakers</h3>
+        <span class="price">$59.99</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="image2.jpg" alt="Bluetooth Headphones" />
+      <div class="product-info">
+        <h3>Bluetooth Headphones</h3>
+        <span class="price">$89.99</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="image3.jpg" alt="Travel Backpack" />
+      <div class="product-info">
+        <h3>Travel Backpack</h3>
+        <span class="price">$45.00</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="image4.jpg" alt="Smart Watch" />
+      <div class="product-info">
+        <h3>Smart Watch</h3>
+        <span class="price">$120.00</span>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer">
+    <button class="close-cart" id="closeCart">&times;</button>
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p class="total">Total: $<span id="cartTotal">0.00</span></p>
+  </div>
+
+  <script src="task1.js"></script>
+</body>
+</html>
